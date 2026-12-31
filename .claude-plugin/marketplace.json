@@ -178,6 +178,24 @@
       },
       "homepage": "https://github.com/obie/skills",
       "license": "MIT"
+    },
+    {
+      "name": "job-feed-pagination",
+      "source": "./skills/job-feed-pagination",
+      "description": "Debug duplicate jobs, repeated cursors and early stops in paginated feeds with a small Node.js reproduction.",
+      "category": "development",
+      "keywords": [
+        "pagination",
+        "debugging",
+        "job-feeds",
+        "testing"
+      ],
+      "version": "1.0.0",
+      "author": {
+        "name": "The Jobs API"
+      },
+      "homepage": "https://thejobsapi.com",
+      "license": "MIT"
     }
   ]
 }
